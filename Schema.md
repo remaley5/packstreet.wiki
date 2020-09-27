@@ -4,9 +4,9 @@
 | ------------- |:-------------:| -----:|
 | `id`            | integer       | PK, unique |
 |   `email`       | string      |   not null, unique |
-|`password`| string       |    not null |
-|`created_at`           | timestamp       |    not null |
-|`updated_at`           | timestamp       |    not null |
+|`hashedPassword`| string       |    not null |
+|`createdAt`           | timestamp       |    not null |
+|`updatedAt`           | timestamp       |    not null |
 
 `hasMany : SavedPackageDesigns` **bonus** :`hasMany : Orders`, 
 
@@ -17,6 +17,8 @@
 | `id`            | integer       | PK, unique |
 |`name`    | text       |    allow null |
 |`user_id`    | integer       |    FK, not null |
+|`createdAt`           | timestamp       |    not null |
+|`updatedAt`           | timestamp       |    not null |
 
 `hasMany: PackageFaces`
 `belongsTo: User`
