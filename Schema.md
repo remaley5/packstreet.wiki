@@ -1,11 +1,11 @@
 # `PackageBase`
 | name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
-| `id`            | integer       | PK, unique |
-| `name`       | text    |   not null, unique |
-| `height`       | integer    |   not null |
-|`width`| integer      |    not null |
-|`depth`| integer     |    not null |
+|`id`            | integer       | PK, unique |
+|`name`       | text    |   not null, unique |
+|`heightOptions`       | array(integer)    |   not null |
+|`widthOptions`| array(integer)       |    not null |
+|`depthOptions`| array(integer)      |    not null |
 |`material`| text    |    not null |
 
 `hasMany : SavedPackageDesigns`
