@@ -29,7 +29,7 @@
 | `id`            | integer       | PK, unique |
 |`name`    | text       |    allow null |
 |`userId`    | integer       |    FK, not null |
-|`packageBase`    | integer       |    FK, not null |
+|`packageBaseId`    | integer       |    FK, not null |
 |`createdAt`           | timestamp       |    not null |
 |`updatedAt`           | timestamp       |    not null |
 
