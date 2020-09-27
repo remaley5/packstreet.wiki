@@ -16,7 +16,7 @@
 | ------------- |:-------------:| -----:|
 | `id`            | integer       | PK, unique |
 |`name`    | text       |    allow null |
-|`user_id`    | integer       |    FK, not null |
+|`userId`    | integer       |    FK, not null |
 |`createdAt`           | timestamp       |    not null |
 |`updatedAt`           | timestamp       |    not null |
 
@@ -30,7 +30,7 @@
 | `id`            | integer       | PK, not null, unique |
 |`side`    | text       |    not null |
 |`color`    | text       |    allow null |
-|`package_design_id`    | float       |    FK, not null |
+|`packageDesignId`    | float       |    FK, not null |
 
 `belongsTo : SavedPackageDesign`
 `hasOne : TextStyle`
@@ -43,7 +43,7 @@
 | `id`            | integer       | PK, not null, unique |
 |`url`    | text       |    not null |
 |`cover` (size)   | text       |    not null |
-|`package_face_id`  | integer       |    FK, not null |
+|`packageFaceId`  | integer       |    FK, not null |
 
 `belongsTo : PackageFace`
 
@@ -52,9 +52,9 @@
 | ------------- |:-------------:| -----:|
 | `id`            | integer       | PK, not null, unique |
 |`text`    | text       |    not null |
-|`font-size`   | integer       |    not null |
-|`font-family`   | text       |    not null |
+|`fontSize`   | integer       |    not null |
+|`fontFamily`   | text       |    not null |
 |`color`   | text       |    not null |
-|`package_face_id`  | integer       |    FK, not null |
+|`packageFaceId`  | integer       |    FK, not null |
 
 `belongsTo : PackageFace`
