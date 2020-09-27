@@ -18,7 +18,7 @@
 |`name`    | text       |    allow null |
 |`user_id`    | integer       |    FK, not null |
 
-`hasMany: Sides`
+`hasMany: PackageFaces`
 `belongsTo: User`
 
 
@@ -30,7 +30,7 @@
 |`color`    | text       |    allow null |
 |`package_design_id`    | float       |    FK, not null |
 
-`hasOne : SavedPackageDesign`
+`belongsTo : SavedPackageDesign`
 `hasOne : TextStyle`
 `hasOne : ImageStyle`
 
@@ -43,7 +43,7 @@
 |`cover` (size)   | text       |    not null |
 |`package_face_id`  | integer       |    FK, not null |
 
-`hasOne : PackageFace`
+`belongsTo : PackageFace`
 
 # `TextStyle`
 | name        | data-type           | details  |
@@ -55,4 +55,4 @@
 |`color`   | text       |    not null |
 |`package_face_id`  | integer       |    FK, not null |
 
-`hasOne : PackageFace`
+`belongsTo : PackageFace`
