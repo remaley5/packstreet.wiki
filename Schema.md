@@ -8,8 +8,7 @@
 |`depth`| integer     |    not null |
 |`material`| text    |    not null |
 
-
-`hasMany : SavedPackageDesigns` **bonus** :`hasMany : Orders`, 
+`hasMany : SavedPackageDesigns`
 
 
 # `User`
@@ -30,11 +29,13 @@
 | `id`            | integer       | PK, unique |
 |`name`    | text       |    allow null |
 |`userId`    | integer       |    FK, not null |
+|`packageBase`    | integer       |    FK, not null |
 |`createdAt`           | timestamp       |    not null |
 |`updatedAt`           | timestamp       |    not null |
 
 `hasMany: PackageFaces`
 `belongsTo: User`
+`belongsTo: PackageBase`
 
 
 # `PackageFace`
