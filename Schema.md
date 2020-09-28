@@ -6,7 +6,9 @@
 |`heightOptions`       | array(integer)    |   not null |
 |`widthOptions`| array(integer)       |    not null |
 |`depthOptions`| array(integer)      |    not null |
-|`material`| text    |    not null |
+|`materialOptions`| array(text)    |    not null |
+|`unitPrice`| integer    |    not null |
+
 
 `hasMany : SavedPackageDesigns`
 
